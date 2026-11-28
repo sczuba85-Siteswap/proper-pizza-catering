@@ -1,0 +1,1 @@
+ALTER TABLE `enquiries` ADD `service_type` varchar(20) DEFAULT 'delivery' NOT NULL;
